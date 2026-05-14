@@ -1,0 +1,26 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: gray;
+}
+
+.container{
+    display: grid;
+    grid-template-columns: repeat(4, 0);
+    grid-template-areas: 
+    "item1 item1 item2 item2 item3 item3 item4 item4"
+    "item5 item5 item6 item6 item7 item7 item8 item8"
+    "item9 item9 item9 item10 item10 item10 item11 item11";   
+    row-gap: 10px;
+    width: 100%;
+    background-color: blue;
+}
+
+img{
+    /* border: 5px solid brown; */
+    width: calc(100% / 25%);
+}
